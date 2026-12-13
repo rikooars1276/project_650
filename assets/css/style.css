@@ -1,0 +1,3 @@
+/* Tambahan kecil di atas Bootstrap */
+.table td, .table th { vertical-align: middle; }
+.kolom-aksi { white-space: nowrap; width: 1%; }
